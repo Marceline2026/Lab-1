@@ -1,0 +1,6 @@
+x = 134
+y = 234
+z = y * x + 1
+if z == 31357:
+    print(str(z) + " is your total")
+
